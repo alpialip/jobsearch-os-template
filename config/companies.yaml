@@ -7,3 +7,9 @@
 greenhouse: []
 ashby: []
 lever: []
+
+# Aggregators with free JSON APIs (no key). Scanned on every run and filtered by
+# your targeting rules, so the very first /scan returns postings before you have
+# added any company boards above.
+aggregators:
+  arbeitnow: "https://www.arbeitnow.com/api/job-board-api"

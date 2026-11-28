@@ -28,7 +28,17 @@ from targeting import load_targeting  # noqa: E402
 PROGRESS = ROOT / ".crawl_progress.json"
 
 CFG = load_targeting(ROOT / "config/targeting.yaml")
-BOARDS = yaml.safe_load((ROOT / "config/companies.yaml").read_text())
+BOARDS = yaml.safe_load((ROOT / "config/companies.yaml").read_text()) or {}
+
+# Built-in aggregator endpoint (fixed public JSON API, no key). Used when
+# companies.yaml omits the `aggregators` block — e.g. a fresh template — so the
+# first /scan still has a zero-config source instead of a KeyError.
+ARBEITNOW_URL = "https://www.arbeitnow.com/api/job-board-api"
+
+
+def arbeitnow_url(boards):
+    """arbeitnow aggregator URL from companies.yaml, else the built-in default."""
+    return ((boards or {}).get("aggregators") or {}).get("arbeitnow") or ARBEITNOW_URL
 UA = {"User-Agent": "jobsearch-os/0.1 (personal job search; contact via application form)"}
 TIMEOUT = 20
 
@@ -159,7 +169,7 @@ def main():
                 errors.append(f"{vendor}/{b['company']}: {type(e).__name__} {str(e)[:80]}")
     if not a.only or a.only == "arbeitnow":
         try:
-            for j in fetch_arbeitnow(BOARDS["aggregators"]["arbeitnow"]): consider(j)
+            for j in fetch_arbeitnow(arbeitnow_url(BOARDS)): consider(j)
         except Exception as e:
             errors.append(f"arbeitnow: {type(e).__name__} {str(e)[:80]}")
 
