@@ -1,0 +1,34 @@
+# Your targeting rules — what to look for and what to reject. Run /onboard and your
+# agent fills these from your answers. Edit freely afterwards; the scorer reads this
+# file at run time. Every section may be omitted — the engine has safe defaults.
+
+location:
+  must_match_any: []            # e.g. ["Remote (Europe)", "<your city>"]
+  remote_regions: ["Europe", "EU"]
+  reject_if_only: []
+  hybrid_ok: true
+
+language:
+  jd_language: en               # skip postings written in another language
+  reject_if_requires: []
+  tolerate: []
+
+titles:
+  include: []                   # e.g. ["Product Manager", "Operations Manager"]
+  exclude: []
+
+seniority_bands: []             # ordered high->low: [{match: [kw], points: int}, ...]
+default_points: 25              # base score for a title matching no band
+boosts: {}                      # domain -> +points
+penalties: {}                   # flag -> -points
+company_tiers: {A: [], B: [], C: [], D: []}
+
+exclusions:
+  companies: []                 # never apply to these
+  repeat_window_days: 180
+
+thresholds:
+  apply: 65
+  maybe: 50
+  backlog_days: 30
+  score_cap_per_run: 25

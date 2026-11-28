@@ -1,0 +1,9 @@
+# Company job boards to poll. Add boards with /discover <company>, or by hand.
+# Three ATS vendors expose public JSON with no auth:
+#   greenhouse: https://boards-api.greenhouse.io/v1/boards/<token>/jobs?content=true
+#   ashby:      https://api.ashbyhq.com/posting-api/job-board/<token>
+#   lever:      https://api.lever.co/v0/postings/<token>?mode=json
+# Run `python scripts/verify_boards.py` after adding companies.
+greenhouse: []
+ashby: []
+lever: []

@@ -1,0 +1,16 @@
+# Feature toggles (design spec section 6.11). All default OFF — tuned for a
+# non-technical user. Ask your agent to turn one on in plain language
+# ("turn on the dashboard"); you never need to edit this file by hand.
+
+apply:
+  # On -> /apply opens the application form and pre-fills it before you submit.
+  # Requires Claude Code (Codex has no reliable browser control; the toggle is
+  # inert there). Nothing is ever auto-submitted either way.
+  browser_prefill: false
+
+dashboard:
+  # On -> a visual view of your pipeline.
+  enabled: false
+  # static = a self-contained HTML page your agent generates (no install).
+  # live   = the full web-app dashboard (needs a Node/Bun install; advanced).
+  mode: static

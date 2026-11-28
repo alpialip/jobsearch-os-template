@@ -1,0 +1,1 @@
+Print `python scripts/tracker.py digest` and `python scripts/tracker.py followups --days 7`. Then, in ≤ 6 lines, tell me what to do today in priority order (approvals first, then follow-ups, then tailoring), and flag any interview in the next 48 hours that has no prep.md yet.

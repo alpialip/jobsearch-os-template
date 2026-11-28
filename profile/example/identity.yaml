@@ -1,0 +1,34 @@
+# Fictional example profile — the shape /onboard fills in for a real user.
+# Nothing here is a real person; replace every field with your own.
+name:
+  first: Jordan
+  last: Rivera
+  full: Jordan Rivera
+
+contact:
+  email: jordan.rivera@example.com
+  phone: "+34 600 000 000"
+  city: Barcelona
+  country: Spain
+  linkedin: https://linkedin.com/in/example-jordan-rivera
+  github: ""
+  portfolio: ""
+
+headline: Growth Marketing Manager · Lifecycle, Paid Acquisition & Marketing Analytics
+
+work_authorisation:
+  status: EU citizen
+  notes: No visa sponsorship required anywhere in the EU.
+
+preferences:
+  locations: ["Barcelona", "Remote (Spain)", "EMEA Remote"]
+  languages: ["English", "Spanish"]
+  seniority: ["Manager", "Senior", "Lead"]
+
+standard_answers:
+  why_you: >
+    I pair lifecycle and paid acquisition with a hands-on analytics habit, so growth
+    decisions are measured rather than guessed. I have taken two B2C products from flat
+    retention to compounding cohorts.
+  notice_period: One month.
+  salary_expectation: "[CHECK] — fill in your own range before applying."

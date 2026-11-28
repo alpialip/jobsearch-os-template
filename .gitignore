@@ -1,0 +1,19 @@
+.env
+.venv/
+tracker.db
+jobs/*.json
+applications/*/
+!applications/.gitkeep
+__pycache__/
+*.pyc
+node_modules/
+dashboard/web/dist/
+.superpowers/
+out/logs/
+out/
+
+.compound-engineering/*.local.yaml
+.context/compound-engineering/
+
+# scraper resume state
+.crawl_progress.json

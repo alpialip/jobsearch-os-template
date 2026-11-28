@@ -1,0 +1,1 @@
+Run only the adversarial screen on `applications/$ARGUMENTS/cv.md` vs `applications/$ARGUMENTS/jd.md`, following `prompts/screen.md`. Write `applications/$ARGUMENTS/screen.md`. Do not edit the CV. Report verdict, coverage %, integrity result, and the top three fixes.

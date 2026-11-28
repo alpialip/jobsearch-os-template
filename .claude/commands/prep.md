@@ -1,0 +1,1 @@
+Build the interview brief for `$ARGUMENTS` following `prompts/prep.md`. Use web search for company news and public interviewer profiles. Write `applications/$ARGUMENTS/prep.md`. Then ask whether I want "mock" mode now.

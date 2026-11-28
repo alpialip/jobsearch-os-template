@@ -1,0 +1,89 @@
+# Fictional example evidence bank — the shape /onboard fills in from a real CV.
+# Every achievement must trace to something the user actually did; invent nothing.
+# This example is fictional and exists only to show the structure.
+
+summary_variants:
+  lifecycle: >
+    Growth marketer focused on lifecycle and retention: email, push and in-product
+    messaging that turns one-off sign-ups into compounding cohorts.
+  acquisition: >
+    Performance marketer running paid acquisition across search and social, with an
+    analytics habit that keeps CAC honest and channels accountable.
+
+employers:
+  - id: nimbus
+    name: Nimbus Grocery
+    location: Barcelona, Spain
+    period: "2021–2025"
+    titles: ["Growth Marketing Manager", "Senior Lifecycle Marketer"]
+    scope: >
+      Owned lifecycle and retention for a grocery-delivery app; a team of three and a
+      six-figure annual CRM budget.
+  - id: pageturner
+    name: PageTurner
+    location: Remote (EMEA)
+    period: "2018–2021"
+    titles: ["Performance Marketing Specialist"]
+    scope: >
+      Ran paid acquisition for a subscription e-reading product across Google and Meta.
+
+achievements:
+  - id: nimbus-winback
+    employer: nimbus
+    date: "2023"
+    situation: Lapsed customers were churning after their first three orders.
+    action: >
+      Designed a four-step win-back lifecycle across email and push, segmented by
+      order recency, and A/B tested incentive depth against margin.
+    result: Reactivated a meaningful share of lapsed users and lifted 90-day retention.
+    metrics: ["+18% 90-day retention", "22% win-back open rate"]
+    tags: ["lifecycle", "retention", "crm", "a/b testing"]
+    strength: 5
+  - id: nimbus-onboarding
+    employer: nimbus
+    date: "2022"
+    situation: First-week drop-off was the biggest leak in the funnel.
+    action: >
+      Rebuilt the onboarding email and in-app message sequence around the first
+      successful order, cutting steps and leading with the single next best action.
+    result: Improved first-week activation and shortened time to first repeat order.
+    metrics: ["+12% first-week activation"]
+    tags: ["lifecycle", "onboarding", "activation"]
+    strength: 4
+  - id: pageturner-paid-scale
+    employer: pageturner
+    date: "2020"
+    situation: Paid acquisition had stalled at a CAC ceiling across two channels.
+    action: >
+      Restructured campaigns around creative testing and audience segmentation, and
+      built a weekly channel-level CAC dashboard the team reviewed together.
+    result: Scaled paid sign-ups while holding CAC flat.
+    metrics: ["2x paid sign-ups", "CAC held flat"]
+    tags: ["paid acquisition", "performance marketing", "analytics", "dashboards"]
+    strength: 4
+  - id: pageturner-attribution
+    employer: pageturner
+    date: "2019"
+    situation: Channel spend decisions were being made on last-click alone.
+    action: >
+      Introduced a simple multi-touch view in the analytics stack and reallocated
+      budget away from over-credited channels.
+    result: Reallocated spend toward channels that actually drove subscriptions.
+    metrics: ["~15% budget reallocated"]
+    tags: ["analytics", "attribution", "paid acquisition"]
+    strength: 3
+
+education:
+  - degree: BA Marketing
+    institution: Universitat de Barcelona
+    year: "2018"
+
+speaking: []
+
+skills:
+  - Lifecycle & CRM (email, push, in-product)
+  - Paid acquisition (Google, Meta)
+  - Marketing analytics & experimentation
+  - SQL (basic), dashboarding
+
+side_projects: []

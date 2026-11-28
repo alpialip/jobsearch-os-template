@@ -1,0 +1,6 @@
+requests>=2.31
+pyyaml>=6.0
+markdown>=3.5
+# optional, for PDF rendering (needs pango/cairo on the OS):
+weasyprint>=60
+defusedxml>=0.7

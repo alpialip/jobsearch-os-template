@@ -1,0 +1,24 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test dependencies
+        # Minimal runtime deps for the test suite. weasyprint is omitted on
+        # purpose: its PDF tests skip when it is absent, and it needs system
+        # pango/cairo libs that aren't worth installing just for CI.
+        run: python -m pip install --upgrade pip && pip install pytest pyyaml requests defusedxml markdown
+
+      - name: Run tests
+        run: python -m pytest tests/ -v

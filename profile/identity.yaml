@@ -1,0 +1,11 @@
+# Your details, used to fill application forms. Run /onboard and your agent writes
+# this from your CV — you need not edit it by hand.
+name: {first: "", last: "", full: ""}
+contact: {email: "", phone: "", city: "", country: "", linkedin: "", github: "", portfolio: ""}
+headline: ""
+work_authorisation: {status: "", notice_period: "", earliest_start: ""}
+preferences:
+  locations: []
+  work_mode: []
+  languages: {}
+  salary_expectation: ""
